@@ -1,5 +1,7 @@
 # 🚀 Vibe Coder Beginning Starter Pack
 
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/awdemos)
+
 Hey, future vibe coder! 👋
 
 Welcome to the **Vibe Coding Academy Starter Pack** — your friendly on-ramp to
